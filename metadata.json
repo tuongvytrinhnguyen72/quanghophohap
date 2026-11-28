@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mô Phỏng 3D Quá Trình Quang Hợp — KHTN 8",
+  "description": "Ứng dụng mô phỏng 3D tương tác minh họa quá trình quang hợp ở thực vật và sự biến đổi hóa học (SGK Khoa học Tự nhiên 8).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
